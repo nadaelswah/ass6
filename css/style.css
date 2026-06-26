@@ -1,0 +1,153 @@
+.page1 {
+  background-image:
+    linear-gradient(rgba(10, 3, 3, 0.938), rgba(10, 3, 3, 0.938)),
+    url(../imgs/hero-bg\ \(1\).jpg);
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  width: 100%;
+}
+.page1 .head a:hover {
+  color: rgb(160, 160, 23);
+}
+.page1 button.WATCH:hover {
+  background-color: rgb(119, 119, 25);
+}
+img.des {
+  width: 35%;
+  border: 2px rgb(113, 138, 22);
+  border-radius: 20px;
+}
+.fle {
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  margin-left: 300px;
+  width: 100%;
+}
+@media screen and (max-width: 700px) {
+  .page1 .text {
+    width: 100%;
+  }
+}
+
+.premium::after {
+  content: "";
+  position: absolute;
+  width: 120px;
+  height: 3px;
+  background: #8e9626;
+  top: 50%;
+  left: calc(100% + 30px);
+  transform: translateY(-50%);
+}
+.premium::before {
+  content: "";
+  position: absolute;
+  width: 120px;
+  height: 3px;
+  background: #8e9626;
+  top: 50%;
+  right: calc(100% + 30px);
+  transform: translateY(-50%);
+}
+.premium {
+  position: relative;
+  display: inline-block;
+  padding: 12px 40px;
+  border: 1px solid #8e9626;
+  border-radius: 50px;
+  color: #8e9626;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+.section-heading {
+  text-align: center;
+  gap: 55px;
+}
+.card-group {
+  width: 80%;
+  margin: auto;
+  gap: 20px;
+  height: 50%;
+  background-color: black;
+}
+.card-group img {
+  border-radius: 20px;
+  border-color: black;
+}
+
+#pg4 {
+  background: #0d1117;
+}
+
+#pg4 .card {
+  transition: 0.4s;
+  cursor: pointer;
+}
+
+#pg4 .card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px #c6ff00;
+}
+
+#pg4 img {
+  height: 300px;
+  object-fit: cover;
+  filter: grayscale(100%);
+}
+
+#pg4 .card:hover img {
+  filter: grayscale(0);
+}
+#pg5 {
+  background: #050505;
+}
+
+#pg5 .form-control {
+  padding: 15px;
+}
+
+#pg5 .form-control:focus {
+  box-shadow: none;
+  border-color: #c6ff00;
+}
+
+#pg5 .btn {
+  border-radius: 30px;
+  padding: 12px 40px;
+  transition: 0.3s;
+}
+
+#pg5 .btn:hover {
+  transform: scale(1.05);
+}
+#pg6 {
+  background: #0d1117;
+}
+
+#pg6 a {
+  transition: 0.3s;
+}
+
+#pg6 a:hover {
+  color: #c6ff00 !important;
+}
+
+#pg6 i {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#pg6 i:hover {
+  color: #c6ff00;
+  transform: translateY(-5px);
+}
+img.icon {
+  width: 50%;
+}
+body {
+  overflow: hidden;
+}
